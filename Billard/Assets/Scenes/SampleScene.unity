@@ -255,6 +255,8 @@ GameObject:
   - component: {fileID: 49922597}
   - component: {fileID: 49922600}
   - component: {fileID: 49922599}
+  - component: {fileID: 49922602}
+  - component: {fileID: 49922601}
   m_Layer: 0
   m_Name: WhiteBall
   m_TagString: Untagged
@@ -334,6 +336,38 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 49922596}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &49922601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 49922596}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 376afb6181285f146894aa30164d556c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  loadSpeed: 2
+  maxForce: 1
+  playerBall: {fileID: 49922602}
+--- !u!114 &49922602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 49922596}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f3c1ce8c685b846b121177107177d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicsCollider
+  shape: 0
+  radius: 0.47
+  scale: {x: 0, y: 0}
+  usePhysics: 1
+  friction: 0
 --- !u!1 &102836060
 GameObject:
   m_ObjectHideFlags: 0
@@ -604,6 +638,50 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 161250056}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &247172564
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 247172566}
+  - component: {fileID: 247172565}
+  m_Layer: 0
+  m_Name: PhysicsManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &247172565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 247172564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c39980c4a77fcc04dbc240e7d18e6406, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicsManager
+--- !u!4 &247172566
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 247172564}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.53357, y: 0, z: 2.74337}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &286194151
 GameObject:
   m_ObjectHideFlags: 0
@@ -989,6 +1067,7 @@ GameObject:
   - component: {fileID: 389188058}
   - component: {fileID: 389188060}
   - component: {fileID: 389188059}
+  - component: {fileID: 389188061}
   m_Layer: 0
   m_Name: Cube (2)
   m_TagString: Untagged
@@ -1068,6 +1147,23 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 389188057}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &389188061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 389188057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f3c1ce8c685b846b121177107177d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicsCollider
+  shape: 1
+  radius: 0
+  scale: {x: 0.839, y: 5.01}
+  usePhysics: 0
+  friction: 0
 --- !u!1 &414744502
 GameObject:
   m_ObjectHideFlags: 0
@@ -2999,6 +3095,7 @@ GameObject:
   - component: {fileID: 1829854222}
   - component: {fileID: 1829854224}
   - component: {fileID: 1829854223}
+  - component: {fileID: 1829854225}
   m_Layer: 0
   m_Name: Cube (1)
   m_TagString: Untagged
@@ -3078,6 +3175,23 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1829854221}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1829854225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1829854221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f3c1ce8c685b846b121177107177d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicsCollider
+  shape: 1
+  radius: 0
+  scale: {x: 1.144697, y: 1}
+  usePhysics: 0
+  friction: 0
 --- !u!1 &1903299945
 GameObject:
   m_ObjectHideFlags: 0
@@ -3352,6 +3466,7 @@ MeshFilter:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 247172566}
   - {fileID: 330585546}
   - {fileID: 832575519}
   - {fileID: 1796309028}

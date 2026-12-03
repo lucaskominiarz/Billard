@@ -6,7 +6,7 @@ public class PhysicsManager : MonoBehaviour
 {
     public static PhysicsManager Instance;
 
-    private List<PhysicsCollider> _sceneColliders;
+    private List<PhysicsCollider> _sceneColliders = new List<PhysicsCollider>();
     
     private void Awake()
     {
@@ -28,7 +28,7 @@ public class PhysicsManager : MonoBehaviour
 
     private void FixedUpdate()
     {
-        foreach (var col in _sceneColliders)
+        foreach (PhysicsCollider col in _sceneColliders)
         {
             if (col.IsMoving())
             {

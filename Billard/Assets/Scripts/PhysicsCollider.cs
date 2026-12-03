@@ -31,10 +31,11 @@ public class PhysicsCollider : MonoBehaviour
     public void AddForce(Vector3 velocity) { _velocity += velocity; }
 
     public void SetVelocity(Vector3 velocity) { _velocity = velocity; }
-    public bool IsMoving() { return _velocity == Vector3.zero; }
+    public bool IsMoving() { return _velocity != Vector3.zero; }
 
     public void UpdatePhysics()
     {
+        Debug.Log("updatephysics");
         transform.position += _velocity;
     }
     
